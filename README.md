@@ -134,7 +134,7 @@ Este projeto me permitiu consolidar conhecimentos em:
 Desenvolvido como parte dos estudos em *Java* e práticas do curso de Java da Alura.
 
 **GitHub**: [@zrur](https://github.com/zrur)  
-**LinkedIn**: [Seu LinkedIn](https://www.linkedin.com/in/arthur-ramos-dos-santos-689a30230/)
+**LinkedIn**: [Arthur](https://www.linkedin.com/in/arthur-ramos-dos-santos-689a30230/)
 
 ## 📄 Licença
 
